@@ -1,0 +1,41 @@
+/* body{
+    font-family: cursive;
+    background-color: orange;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    width: 400px;
+    margin: 60px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 12px;
+    text-align: center;
+}
+
+input{
+    width: 80%;
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid orange;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button{
+    padding: 10px 20px;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+.result{
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}   */
